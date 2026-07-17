@@ -1,2 +1,2 @@
 # Azure_Tasks
-This repo tasks are about microsoft Azure.
+We will upload here tasks about Microsoft Azure.
